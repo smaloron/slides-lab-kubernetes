@@ -1,0 +1,18 @@
+/* Masque la liste de slides dans le mode présentateur */
+.slidev-presenter-list,
+.slidev-presenter aside {
+  display: none !important;
+}
+
+/* Laisse les notes prendre toute la largeur */
+.slidev-presenter-notes {
+  width: 100% !important;
+}
+
+.slidev-presenter .bg-main > .flex > div:last-child {
+  display: none !important;
+}
+
+#slidev-goto-dialog {
+    display: none !important;
+}
